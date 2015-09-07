@@ -1,1 +1,2 @@
-Welcome to the JAWSDAYS2015_Themes wiki!
+* [公式サイトWordPress設定など](https://github.com/jaws-ug/JAWSDAYS2015_Themes/wiki/%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88WordPress%E8%A8%AD%E5%AE%9A%E3%81%AA%E3%81%A9)
+* [次回以降の検討課題](https://github.com/jaws-ug/JAWSDAYS2015_Themes/wiki/%E6%AC%A1%E5%9B%9E%E4%BB%A5%E9%99%8D%E3%81%AE%E6%A4%9C%E8%A8%8E%E8%AA%B2%E9%A1%8C)
